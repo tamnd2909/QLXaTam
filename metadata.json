@@ -1,0 +1,6 @@
+{
+  "name": "THACO - Hệ thống quản lý giao việc xả tấm, xả băng",
+  "description": "Bộ 11 giao diện web mô phỏng phần mềm ERP quản lý giao việc xả tấm, xả băng của THACO phục vụ báo cáo PowerPoint và minh họa quy trình 8 bước.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
